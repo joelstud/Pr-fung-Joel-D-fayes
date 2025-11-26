@@ -1,0 +1,4 @@
+wwwroot\appsettings.Development.json
+wwwroot\appsettings.json
+C:\temp\Joel-BZT\Prüfung Joel Defayes\Pr-fung-Joel-D-fayes\Prüfung Joel Defayes\Prüfung Joel Defayes\Prüfung Joel Defayes.Client\wwwroot\appsettings.Development.json
+C:\temp\Joel-BZT\Prüfung Joel Defayes\Pr-fung-Joel-D-fayes\Prüfung Joel Defayes\Prüfung Joel Defayes\Prüfung Joel Defayes.Client\wwwroot\appsettings.json

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\temp\\Joel-BZT\\Pr\u00FCfung Joel Defayes\\Pr-fung-Joel-D-fayes\\Pr\u00FCfung Joel Defayes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF69F55D-C388-49C2-9A80-27123B36F147}|Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes.csproj|c:\\temp\\joel-bzt\\pr\u00FCfung joel defayes\\pr-fung-joel-d-fayes\\pr\u00FCfung joel defayes\\pr\u00FCfung joel defayes\\pr\u00FCfung joel defayes\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF69F55D-C388-49C2-9A80-27123B36F147}|Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes.csproj|solutionrelative:pr\u00FCfung joel defayes\\pr\u00FCfung joel defayes\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF69F55D-C388-49C2-9A80-27123B36F147}|Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes.csproj|c:\\temp\\joel-bzt\\pr\u00FCfung joel defayes\\pr-fung-joel-d-fayes\\pr\u00FCfung joel defayes\\pr\u00FCfung joel defayes\\pr\u00FCfung joel defayes\\components\\pages\\joel_defayes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF69F55D-C388-49C2-9A80-27123B36F147}|Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes.csproj|solutionrelative:pr\u00FCfung joel defayes\\pr\u00FCfung joel defayes\\components\\pages\\joel_defayes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\temp\\Joel-BZT\\Pr\u00FCfung Joel Defayes\\Pr-fung-Joel-D-fayes\\Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\temp\\Joel-BZT\\Pr\u00FCfung Joel Defayes\\Pr-fung-Joel-D-fayes\\Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Components\\Layout\\NavMenu.razor*",
+              "RelativeToolTip": "Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Components\\Layout\\NavMenu.razor*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB4AAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T15:37:10.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Joel_Defayes.razor",
+              "DocumentMoniker": "C:\\temp\\Joel-BZT\\Pr\u00FCfung Joel Defayes\\Pr-fung-Joel-D-fayes\\Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Components\\Pages\\Joel_Defayes.razor",
+              "RelativeDocumentMoniker": "Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Components\\Pages\\Joel_Defayes.razor",
+              "ToolTip": "C:\\temp\\Joel-BZT\\Pr\u00FCfung Joel Defayes\\Pr-fung-Joel-D-fayes\\Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Components\\Pages\\Joel_Defayes.razor",
+              "RelativeToolTip": "Pr\u00FCfung Joel Defayes\\Pr\u00FCfung Joel Defayes\\Components\\Pages\\Joel_Defayes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T15:37:05.39Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
